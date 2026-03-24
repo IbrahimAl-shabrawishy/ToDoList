@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="w-50 m-auto shadow task-form p-4 my-5 rounded-4">
+      <h1 class="text-white">ToDo List</h1>
+
+      <input
+        id="taskInput"
+        type="text"
+        class="form-control my-3"
+        placeholder="Type Your Task..."
+      />
+      <button id="btn" class="btn btn-primary">Add Task</button>
+      <h4 class="text-white my-4 text-center">All Tasks</h4>
+
+      <div class="tasks text-white" id="tasks">
+        <div
+          class="task px-4 d-flex justify-content-between w-75 m-auto shadow align-items-center p-2 rounded-4"
+        >
+          <p
+            class="task-text m-0 p-0 ${arr[i].completed?'text-decoration-line-through':''}"
+          >
+            kkk
+          </p>
+
+          <div>
+            <i class="fa-regular fa-circle-check"></i>
+            <i class="fa-solid fa-trash"></i>
+          </div>
+        </div>
+
+        <br />
+      </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+  </body>
+</html>

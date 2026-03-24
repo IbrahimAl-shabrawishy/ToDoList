@@ -1,0 +1,26 @@
+body {
+  background-color: #013950;
+  font-family: "Lora", serif;
+}
+
+.task-form {
+  background-color: #012839;
+}
+
+.task {
+  background-color: #009788;
+  cursor: pointer;
+  transition: all 0.4s;
+}
+.task:hover {
+  width: 80% !important;
+}
+
+.task i {
+  padding: 10px;
+  color: #012839;
+}
+
+.task i:hover {
+  color: #fff;
+}
